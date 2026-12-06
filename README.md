@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202/wolf-small/makefun-news-20261207/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202)
 [![reward](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202/wolf-small/makefun-news-20261207/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-55c7c202)
 
-One newspaper front page (1024x1024 PNG) summing up the world news of Monday 7 December 2026: a Bitcoin lead story with a price chart, top stories, World / Money / Sport columns, briefs, and a labelled background strip. Every story is a real reported story with its source and date named on the page. Rendered deterministically with Pillow and bundled fonts; runs offline.
+One newspaper front page (1024x1024 PNG) summing up the world news of Monday 7 December 2026: 29 real reported stories with source and date on the page — a Reko Diq lead story, top stories, World / Money & Tech / Sport & Science columns, and a Monday wire digest. The page is pre-rendered with Pillow (`render_card.py`) and shipped as `entry.png`; `main.py` is a stdlib-only copier that writes it to the output directory. Runs offline.
 
 ## Run it
 
